@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gloria Chaney - Book Strategist Specialist</title>
+<meta name="description" content="Gloria Chaney helps authors craft, position, and launch books that change lives. Premium email-based strategic services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{font-family:'Inter',sans-serif;background:#fff;color:#1a1a1a;overflow-x:hidden;line-height:1.7;}
+img{max-width:100%;display:block;}
+::selection{background:#1a1a1a;color:#fff;}
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-track{background:#f5f5f5;}
+::-webkit-scrollbar-thumb{background:#1a1a1a;border-radius:3px;}
+
+#preloader{position:fixed;inset:0;background:#000;z-index:99999;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;transition:opacity 0.9s ease,visibility 0.9s ease;}
+#preloader.done{opacity:0;visibility:hidden;}
+.pspin{width:42px;height:42px;border:2px solid rgba(255,255,255,0.08);border-top-color:#fff;border-radius:50%;animation:spin 0.9s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.pname{font-family:'Playfair Display',serif;font-size:1.5rem;color:#fff;letter-spacing:7px;text-transform:uppercase;text-align:center;}
+.prole{font-family:'Inter',sans-serif;font-size:0.48rem;color:rgba(255,255,255,0.32);letter-spacing:6px;text-transform:uppercase;text-align:center;}
+.ptrack{width:160px;height:1px;background:rgba(255,255,255,0.08);margin-top:10px;overflow:hidden;}
+.pfill{height:100%;width:0;background:#fff;animation:pf 2.2s ease forwards;}
+@keyframes pf{to{width:100%;}}
+
+.sr{opacity:0;transform:translateY(45px);transition:all 0.85s cubic-bezier(0.25,0.46,0.45,0.94);}
+.sr.on{opacity:1;transform:translateY(0);}
+.srl{opacity:0;transform:translateX(-55px);transition:all 0.85s cubic-bezier(0.25,0.46,0.45,0.94);}
+.srl.on{opacity:1;transform:translateX(0);}
+.srr{opacity:0;transform:translateX(55px);transition:all 0.85s cubic-bezier(0.25,0.46,0.45,0.94);}
+.srr.on{opacity:1;transform:translateX(0);}
+.d1{transition-delay:0.1s;}.d2{transition-delay:0.2s;}.d3{transition-delay:0.3s;}.d4{transition-delay:0.4s;}.d5{transition-delay:0.5s;}
+
+.nav{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:20px 55px;display:flex;justify-content:space-between;align-items:center;transition:all 0.45s ease;background:transparent;}
+.nav.scrolled{background:rgba(255,255,255,0.97);backdrop-filter:blur(22px);padding:13px 55px;box-shadow:0 1px 25px rgba(0,0,0,0.07);}
+.logo{font-family:'Playfair Display',serif;font-size:1.4rem;color:#fff;text-decoration:none;font-weight:700;letter-spacing:1px;transition:color 0.3s;}
+.nav.scrolled .logo{color:#1a1a1a;}
+.logo small{display:block;font-family:'Inter',sans-serif;font-size:0.48rem;font-weight:400;letter-spacing:5px;text-transform:uppercase;color:rgba(255,255,255,0.42);margin-top:1px;transition:color 0.3s;}
+.nav.scrolled .logo small{color:#aaa;}
+.nlinks{display:flex;list-style:none;gap:30px;align-items:center;}
+.nlinks a{font-size:0.68rem;color:rgba(255,255,255,0.62);text-decoration:none;letter-spacing:2px;text-transform:uppercase;transition:color 0.3s;}
+.nav.scrolled .nlinks a{color:#777;}
+.nlinks a:hover{color:#fff;}
+.nav.scrolled .nlinks a:hover{color:#1a1a1a;}
+.nlinks .nbtn{padding:10px 22px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.18);color:#fff !important;transition:all 0.3s;}
+.nav.scrolled .nlinks .nbtn{background:#1a1a1a;border-color:#1a1a1a;color:#fff !important;}
+.nlinks .nbtn:hover{background:rgba(255,255,255,0.2) !important;}
+.nav.scrolled .nlinks .nbtn:hover{background:#333 !important;}
+.ham{display:none;flex-direction:column;cursor:pointer;gap:5px;z-index:1001;}
+.ham span{width:23px;height:1.5px;background:#fff;transition:all 0.3s;}
+.nav.scrolled .ham span{background:#1a1a1a;}
+.ham.open span:nth-child(1){transform:rotate(45deg) translate(4px,5px);}
+.ham.open span:nth-child(2){opacity:0;}
+.ham.open span:nth-child(3){transform:rotate(-45deg) translate(4px,-5px);}
+.mmenu{display:none;position:fixed;inset:0;background:rgba(255,255,255,0.99);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;visibility:hidden;transition:all 0.45s ease;}
+.mmenu.open{opacity:1;visibility:visible;}
+.mmenu a{font-size:0.82rem;color:#1a1a1a;text-decoration:none;letter-spacing:5px;text-transform:uppercase;transition:color 0.3s;}
+.mmenu a:hover{color:#888;}
+
+.hero{min-height:100vh;display:flex;align-items:center;padding:125px 55px 85px;background:#000;color:#fff;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 25% 50%,rgba(255,255,255,0.025) 0%,transparent 55%);}
+.hdots{position:absolute;inset:0;overflow:hidden;pointer-events:none;}
+.hdot{position:absolute;width:2px;height:2px;background:rgba(255,255,255,0.15);border-radius:50%;animation:df 18s infinite ease-in-out;}
+.hdot:nth-child(1){left:8%;top:20%;animation-delay:0s;animation-duration:20s;}
+.hdot:nth-child(2){left:20%;top:60%;animation-delay:3s;animation-duration:16s;}
+.hdot:nth-child(3){left:45%;top:25%;animation-delay:5s;animation-duration:22s;}
+.hdot:nth-child(4){left:65%;top:70%;animation-delay:1.5s;animation-duration:18s;}
+.hdot:nth-child(5){left:80%;top:35%;animation-delay:4s;animation-duration:14s;}
+.hdot:nth-child(6){left:35%;top:80%;animation-delay:6s;animation-duration:19s;}
+@keyframes df{0%,100%{transform:translateY(0);opacity:0.1;}50%{transform:translateY(-25px);opacity:0.35;}}
+.hwrap{display:flex;align-items:center;justify-content:space-between;max-width:1200px;width:100%;margin:0 auto;gap:65px;position:relative;z-index:1;}
+.htxt{flex:1;max-width:635px;}
+.hlab{font-size:0.58rem;letter-spacing:7px;text-transform:uppercase;color:rgba(255,255,255,0.36);margin-bottom:24px;opacity:0;animation:fu 0.9s ease 0.3s forwards;display:flex;align-items:center;gap:14px;}
+.hlab::before{content:'';width:28px;height:1px;background:rgba(255,255,255,0.32);}
+.htitle{font-family:'Playfair Display',serif;font-size:3.1rem;font-weight:700;line-height:1.15;margin-bottom:24px;opacity:0;animation:fu 0.9s ease 0.5s forwards;}
+.htitle em{font-style:italic;color:rgba(255,255,255,0.52);}
+.hdesc{font-size:0.93rem;color:rgba(255,255,255,0.46);line-height:1.88;margin-bottom:38px;opacity:0;animation:fu 0.9s ease 0.7s forwards;}
+.hbtns{display:flex;gap:16px;flex-wrap:wrap;opacity:0;animation:fu 0.9s ease 0.9s forwards;}
+.bw{display:inline-flex;align-items:center;gap:10px;padding:15px 34px;background:#fff;color:#000;text-decoration:none;font-size:0.63rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;transition:all 0.3s;border:none;cursor:pointer;}
+.bw:hover{background:#ebebeb;}
+.bo{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;background:transparent;color:rgba(255,255,255,0.62);text-decoration:none;font-size:0.63rem;letter-spacing:3px;text-transform:uppercase;border:1px solid rgba(255,255,255,0.18);transition:all 0.3s;}
+.bo:hover{border-color:rgba(255,255,255,0.42);color:#fff;}
+.himgw{flex:0 0 350px;opacity:0;animation:fu 0.9s ease 0.65s forwards;}
+.hpic{width:330px;height:430px;position:relative;}
+.hpic::before{content:'';position:absolute;top:-12px;left:-12px;width:100%;height:100%;border:1px solid rgba(255,255,255,0.07);z-index:0;}
+.hpic::after{content:'';position:absolute;bottom:-12px;right:-12px;width:75px;height:75px;border-bottom:1px solid rgba(255,255,255,0.16);border-right:1px solid rgba(255,255,255,0.16);z-index:0;}
+.hpic img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1;filter:brightness(0.88) contrast(1.04);}
+.hbadge{position:absolute;bottom:32px;left:-42px;background:rgba(0,0,0,0.92);border:1px solid rgba(255,255,255,0.07);padding:13px 20px;z-index:2;display:flex;align-items:center;gap:9px;}
+.bdot{width:6px;height:6px;background:#fff;border-radius:50%;animation:bp 2s ease-in-out infinite;}
+@keyframes bp{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,0.28);}50%{box-shadow:0 0 0 8px rgba(255,255,255,0);}}
+.hbadge span{font-size:0.47rem;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.58);}
+@keyframes fu{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
+
+.trust{padding:24px 55px;background:#fafafa;border-bottom:1px solid #efefef;}
+.trustin{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:45px;flex-wrap:wrap;}
+.ti{display:flex;align-items:center;gap:7px;font-size:0.57rem;letter-spacing:2px;text-transform:uppercase;color:#bbb;}
+.ti i{color:#1a1a1a;font-size:0.6rem;}
+
+section{padding:105px 55px;}
+.wrap{max-width:1120px;margin:0 auto;}
+.slab{font-size:0.53rem;letter-spacing:7px;text-transform:uppercase;color:#bbb;margin-bottom:13px;display:flex;align-items:center;gap:12px;}
+.slab::before{content:'';width:22px;height:1px;background:#ddd;}
+.stitle{font-family:'Playfair Display',serif;font-size:2.45rem;font-weight:700;color:#1a1a1a;line-height:1.2;margin-bottom:18px;}
+.sdesc{font-size:0.88rem;color:#888;line-height:1.85;max-width:660px;margin-bottom:48px;}
+.bar{width:38px;height:2px;background:#1a1a1a;margin-bottom:24px;}
+.barc{width:38px;height:2px;background:#1a1a1a;margin:0 auto 24px;}
+.dk{background:#060606;color:#fff;}
+.dk .slab{color:rgba(255,255,255,0.27);}
+.dk .slab::before{background:rgba(255,255,255,0.18);}
+.dk .stitle{color:#fff;}
+.dk .sdesc{color:rgba(255,255,255,0.4);}
+.dk .bar,.dk .barc{background:rgba(255,255,255,0.65);}
+.gy{background:#f7f7f7;}
+
+.abgrid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
+.abpic{position:relative;}
+.abpic img{width:100%;height:530px;object-fit:cover;filter:brightness(0.93);}
+.abtag{position:absolute;bottom:-14px;right:-14px;background:#1a1a1a;color:#fff;padding:12px 24px;font-size:0.47rem;letter-spacing:5px;text-transform:uppercase;}
+.abtxt p{font-size:0.88rem;color:#777;line-height:1.92;margin-bottom:17px;}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px;}
+.vc{padding:17px;border:1px solid #eee;transition:all 0.35s;}
+.vc:hover{border-color:#1a1a1a;transform:translateY(-2px);}
+.vc h4{font-size:0.52rem;letter-spacing:3px;text-transform:uppercase;color:#1a1a1a;margin-bottom:5px;}
+.vc p{font-size:0.76rem;color:#bbb;line-height:1.55;margin-bottom:0;}
+
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:52px;}
+.pcard{text-align:center;padding:40px 20px;border:1px solid rgba(255,255,255,0.05);transition:all 0.45s;}
+.pcard:hover{border-color:rgba(255,255,255,0.12);transform:translateY(-5px);}
+.pnum{font-family:'Playfair Display',serif;font-size:2.2rem;color:rgba(255,255,255,0.06);font-weight:700;margin-bottom:13px;}
+.pcard i{font-size:1.25rem;color:rgba(255,255,255,0.72);margin-bottom:15px;display:block;}
+.pcard h3{font-family:'Playfair Display',serif;font-size:0.93rem;color:#fff;margin-bottom:9px;}
+.pcard p{font-size:0.76rem;color:rgba(255,255,255,0.36);line-height:1.65;}
+
+.svcc{border:1px solid #ececec;margin-bottom:12px;overflow:hidden;}
+.svch{padding:25px 32px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;transition:background 0.3s;}
+.svch:hover{background:#fafafa;}
+.svchl{display:flex;align-items:center;gap:22px;}
+.svcn{font-family:'Playfair Display',serif;font-size:1.5rem;color:#e0e0e0;font-weight:700;}
+.svch h3{font-family:'Playfair Display',serif;font-size:1.12rem;color:#1a1a1a;margin-bottom:3px;}
+.svch span{font-size:0.73rem;color:#bbb;}
+.svca{font-size:0.78rem;color:#bbb;transition:transform 0.35s;}
+.svca.open{transform:rotate(180deg);}
+.svcb{max-height:0;overflow:hidden;transition:max-height 0.55s ease;}
+.svcb.open{max-height:1600px;}
+.svci{padding:28px 32px 34px;border-top:1px solid #f2f2f2;}
+.svci>p{font-size:0.86rem;color:#888;line-height:1.88;margin-bottom:24px;}
+.deli{display:flex;gap:15px;padding:13px 0;border-bottom:1px solid #f5f5f5;}
+.deli:last-of-type{border-bottom:none;}
+.deli i{color:#1a1a1a;font-size:0.58rem;margin-top:5px;flex-shrink:0;}
+.deli h4{font-size:0.63rem;letter-spacing:2px;text-transform:uppercase;color:#1a1a1a;margin-bottom:4px;}
+.deli p{font-size:0.8rem;color:#bbb;line-height:1.65;}
+.svco{margin-top:24px;padding:20px 22px;background:#f8f8f8;border-left:2px solid #1a1a1a;}
+.svco h4{font-size:0.52rem;letter-spacing:3px;text-transform:uppercase;color:#1a1a1a;margin-bottom:6px;}
+.svco p{font-family:'Playfair Display',serif;font-size:0.95rem;color:#777;font-style:italic;line-height:1.65;}
+
+.agrid{display:grid;gap:32px;margin-top:52px;}
+.acard{display:grid;grid-template-columns:205px 1fr;gap:38px;padding:40px;border:1px solid rgba(255,255,255,0.06);transition:all 0.45s;align-items:start;}
+.acard:hover{border-color:rgba(255,255,255,0.14);transform:translateY(-2px);}
+.avis{display:flex;flex-direction:column;align-items:center;gap:16px;}
+.apic{width:135px;height:135px;border-radius:50%;overflow:hidden;border:2px solid rgba(255,255,255,0.1);transition:all 0.45s;cursor:pointer;}
+.apic:hover{border-color:rgba(255,255,255,0.3);transform:scale(1.07);}
+.apic img{width:100%;height:100%;object-fit:cover;}
+.abk{width:135px;height:192px;overflow:hidden;border:1px solid rgba(255,255,255,0.07);transition:all 0.45s;cursor:pointer;}
+.abk:hover{border-color:rgba(255,255,255,0.22);transform:scale(1.05);}
+.abk img{width:100%;height:100%;object-fit:cover;}
+.amz{display:flex;align-items:center;justify-content:center;gap:7px;padding:9px 16px;width:135px;background:rgba(255,153,0,0.06);border:1px solid rgba(255,153,0,0.16);color:#ff9900;text-decoration:none;font-size:0.47rem;letter-spacing:2px;text-transform:uppercase;transition:all 0.3s;}
+.amz:hover{background:rgba(255,153,0,0.13);border-color:#ff9900;}
+.aname{font-family:'Playfair Display',serif;font-size:1.38rem;color:#fff;margin-bottom:5px;}
+.agen{font-size:0.83rem;color:rgba(255,255,255,0.4);font-style:italic;margin-bottom:3px;display:block;}
+.arole{font-size:0.47rem;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.22);margin-bottom:16px;display:block;}
+.aem{display:inline-flex;align-items:center;gap:7px;font-size:0.68rem;color:rgba(255,255,255,0.7);text-decoration:none;margin-bottom:18px;padding:7px 14px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);transition:all 0.3s;}
+.aem:hover{background:rgba(255,255,255,0.08);color:#fff;}
+.aem i{font-size:0.57rem;}
+.abl{margin-bottom:13px;}
+.abl h4{font-size:0.47rem;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.36);margin-bottom:5px;}
+.abl p{font-size:0.81rem;color:rgba(255,255,255,0.35);line-height:1.78;}
+.aq{margin-top:16px;padding:18px 22px;background:rgba(255,255,255,0.02);border-left:2px solid rgba(255,255,255,0.12);}
+.aq p{font-family:'Playfair Display',serif;font-size:0.93rem;color:rgba(255,255,255,0.42);font-style:italic;line-height:1.78;}
+
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;}
+.rc{padding:32px 24px;border:1px solid #ebebeb;text-align:center;transition:all 0.4s;}
+.rc:hover{border-color:#1a1a1a;transform:translateY(-4px);}
+.rc i{font-size:1.35rem;color:#1a1a1a;margin-bottom:15px;}
+.rc h4{font-family:'Playfair Display',serif;font-size:0.95rem;color:#1a1a1a;margin-bottom:9px;}
+.rc p{font-size:0.76rem;color:#bbb;line-height:1.65;}
+
+.rdgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;}
+.rdc{padding:35px 24px;border:1px solid rgba(255,255,255,0.05);text-align:center;transition:all 0.4s;}
+.rdc:hover{border-color:rgba(255,255,255,0.14);transform:translateY(-4px);}
+.rdc i{font-size:1.45rem;color:rgba(255,255,255,0.68);margin-bottom:15px;}
+.rdc h3{font-family:'Playfair Display',serif;font-size:0.95rem;color:#fff;margin-bottom:9px;}
+.rdc p{font-size:0.76rem;color:rgba(255,255,255,0.33);line-height:1.65;}
+.nlb{margin-top:52px;padding:52px;border:1px solid rgba(255,255,255,0.07);text-align:center;}
+.nlb h3{font-family:'Playfair Display',serif;font-size:1.65rem;color:#fff;margin-bottom:12px;}
+.nlb>p{font-size:0.86rem;color:rgba(255,255,255,0.36);margin-bottom:26px;max-width:530px;margin-left:auto;margin-right:auto;}
+.nlt{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-bottom:26px;}
+.nli{display:flex;align-items:center;gap:6px;font-size:0.52rem;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.3);}
+.nli i{color:rgba(255,255,255,0.52);}
+
+.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;}
+.bc{border:1px solid #ebebeb;transition:all 0.4s;overflow:hidden;}
+.bc:hover{border-color:#1a1a1a;transform:translateY(-4px);}
+.bctop{padding:24px 22px 13px;}
+.bcat{font-size:0.43rem;letter-spacing:5px;text-transform:uppercase;color:#ccc;margin-bottom:9px;display:inline-block;}
+.bc h3{font-family:'Playfair Display',serif;font-size:0.95rem;color:#1a1a1a;line-height:1.38;}
+.bc>p{font-size:0.76rem;color:#bbb;line-height:1.68;padding:0 22px 20px;}
+.blink{display:block;padding:13px 22px;border-top:1px solid #f0f0f0;font-size:0.47rem;letter-spacing:3px;text-transform:uppercase;color:#1a1a1a;text-decoration:none;transition:all 0.3s;}
+.blink:hover{background:#fafafa;}
+
+.ctgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:68px;align-items:start;}
+.ctl p{font-size:0.86rem;color:#777;line-height:1.9;margin-bottom:25px;}
+.cti{display:flex;align-items:center;gap:14px;margin-bottom:15px;padding:12px 0;border-bottom:1px solid #f2f2f2;}
+.ctic{width:37px;height:37px;display:flex;align-items:center;justify-content:center;border:1px solid #e8e8e8;color:#1a1a1a;font-size:0.63rem;flex-shrink:0;}
+.ctt .lb{font-size:0.47rem;letter-spacing:3px;text-transform:uppercase;color:#ccc;display:block;}
+.ctt .vl{font-size:0.83rem;color:#1a1a1a;}
+.ctt a{font-size:0.83rem;color:#1a1a1a;text-decoration:none;transition:color 0.3s;}
+.ctt a:hover{color:#777;}
+.rtb{margin-top:28px;padding:22px;border:1px solid #eee;background:#fafafa;}
+.rtb h4{font-size:0.47rem;letter-spacing:3px;text-transform:uppercase;color:#1a1a1a;margin-bottom:13px;}
+.rtr{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #f5f5f5;}
+.rtr:last-child{border-bottom:none;}
+.rtr span:first-child{font-size:0.78rem;color:#bbb;}
+.rtr span:last-child{font-size:0.6rem;color:#1a1a1a;letter-spacing:1px;font-weight:600;}
+
+.fbox{padding:42px;border:1px solid #eee;background:#fafafa;}
+.fbox h3{font-family:'Playfair Display',serif;font-size:1.38rem;color:#1a1a1a;margin-bottom:4px;}
+.fbox .fsub{font-size:0.78rem;color:#ccc;margin-bottom:25px;display:block;}
+.fg{margin-bottom:15px;}
+.fg label{display:block;font-size:0.47rem;letter-spacing:3px;text-transform:uppercase;color:#ccc;margin-bottom:6px;}
+.fg input,.fg select,.fg textarea{width:100%;padding:12px 16px;background:#fff;border:1px solid #ddd;color:#1a1a1a;font-family:'Inter',sans-serif;font-size:0.82rem;outline:none;transition:all 0.3s;}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:#1a1a1a;}
+.fg input::placeholder,.fg textarea::placeholder{color:#ccc;}
+.fg textarea{min-height:95px;resize:vertical;}
+.fg select{appearance:none;cursor:pointer;}
+.fg select option{background:#fff;color:#1a1a1a;}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:15px;}
+.subbtn{width:100%;padding:15px;background:#1a1a1a;color:#fff;border:none;font-family:'Inter',sans-serif;font-size:0.6rem;font-weight:600;letter-spacing:5px;text-transform:uppercase;cursor:pointer;transition:all 0.3s;margin-top:8px;}
+.subbtn:hover{background:#333;}
+
+.fin{padding:135px 55px;text-align:center;background:#000;color:#fff;position:relative;overflow:hidden;}
+.finin{position:relative;z-index:1;max-width:760px;margin:0 auto;}
+.fin h2{font-family:'Playfair Display',serif;font-size:2.65rem;font-weight:700;line-height:1.22;margin-bottom:22px;}
+.fin h2 em{font-style:italic;color:rgba(255,255,255,0.46);}
+.finin>p{font-size:0.88rem;color:rgba(255,255,255,0.36);line-height:1.88;margin-bottom:35px;}
+.finb{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+
+.footer{padding:68px 55px 35px;background:#000;color:rgba(255,255,255,0.28);border-top:1px solid rgba(255,255,255,0.032);}
+.ftgrid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px;}
+.ftbrand .ftlogo{font-family:'Playfair Display',serif;font-size:1.18rem;color:#fff;margin-bottom:3px;}
+.ftbrand .ftsub{font-size:0.42rem;letter-spacing:5px;text-transform:uppercase;color:rgba(255,255,255,0.17);display:block;margin-bottom:16px;}
+.ftbrand p{font-size:0.76rem;color:rgba(255,255,255,0.24);line-height:1.78;margin-bottom:16px;}
+.ftem{display:inline-flex;align-items:center;gap:7px;font-size:0.63rem;color:rgba(255,255,255,0.58);text-decoration:none;transition:color 0.3s;}
+.ftem:hover{color:#fff;}
+.ftcol h4{font-size:0.47rem;letter-spacing:5px;text-transform:uppercase;color:rgba(255,255,255,0.33);margin-bottom:18px;}
+.ftcol ul{list-style:none;}
+.ftcol ul li{margin-bottom:10px;}
+.ftcol ul li a{font-size:0.73rem;color:rgba(255,255,255,0.24);text-decoration:none;transition:color 0.3s;}
+.ftcol ul li a:hover{color:#fff;}
+.ftbot{max-width:1120px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.032);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.ftbot p{font-size:0.47rem;letter-spacing:2px;color:rgba(255,255,255,0.14);}
+.ftbot .fq{font-family:'Playfair Display',serif;font-size:0.78rem;color:rgba(255,255,255,0.1);font-style:italic;}
+
+.btt{position:fixed;bottom:26px;right:26px;width:40px;height:40px;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:0.68rem;opacity:0;visibility:hidden;transition:all 0.35s;z-index:100;}
+.btt.show{opacity:1;visibility:visible;}
+.btt:hover{background:#333;}
+
+@media(max-width:1024px){
+section{padding:78px 38px;}.hero{padding:108px 38px 68px;}.hwrap{flex-direction:column;text-align:center;gap:48px;}.htxt{max-width:100%;}.hlab{justify-content:center;}.hbtns{justify-content:center;}.himgw{flex:none;}.hpic{width:285px;height:375px;margin:0 auto;}.hbadge{display:none;}.abgrid,.ctgrid{grid-template-columns:1fr;gap:48px;}.pgrid{grid-template-columns:1fr 1fr;}.rgrid,.rdgrid,.bgrid{grid-template-columns:1fr 1fr;}.ftgrid{grid-template-columns:1fr 1fr;gap:35px;}.acard{grid-template-columns:1fr;gap:26px;}.avis{flex-direction:row;gap:15px;flex-wrap:wrap;}
+}
+@media(max-width:768px){
+.nav{padding:14px 22px;}.nav.scrolled{padding:10px 22px;}.nlinks{display:none;}.ham{display:flex;}.mmenu{display:flex;}section{padding:62px 22px;}.hero{padding:88px 22px 52px;min-height:auto;}.htitle{font-size:1.88rem;}.hpic{width:235px;height:305px;}.hpic::before,.hpic::after{display:none;}.stitle{font-size:1.72rem;}.pgrid,.rgrid,.rdgrid,.bgrid{grid-template-columns:1fr;}.frow{grid-template-columns:1fr;}.fbox{padding:26px;}.ftgrid{grid-template-columns:1fr;gap:25px;}.ftbot{flex-direction:column;text-align:center;}.fin{padding:78px 22px;}.fin h2{font-size:1.82rem;}.trustin{flex-direction:column;gap:14px;}.nlb{padding:32px 22px;}.nlt{flex-direction:column;gap:10px;}.acard{padding:24px;}.apic{width:95px;height:95px;}.abk{width:95px;height:138px;}.amz{width:95px;}.vgrid{grid-template-columns:1fr;}
+}
+@media(max-width:480px){
+.htitle{font-size:1.52rem;}.stitle{font-size:1.42rem;}.hbtns{flex-direction:column;}.bw,.bo{width:100%;justify-content:center;}.finb{flex-direction:column;align-items:center;}.finb .bw,.finb .bo{width:100%;justify-content:center;}
+}
+</style>
+</head>
+<body>
+
+<div id="preloader">
+<div class="pspin"></div>
+<div class="pname">Gloria Chaney</div>
+<div class="prole">Book Strategist Specialist</div>
+<div class="ptrack"><div class="pfill"></div></div>
+</div>
+
+<nav class="nav" id="mainNav">
+<a href="#home" class="logo">GC<small>Book Strategist Specialist</small></a>
+<ul class="nlinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#authors">Authors</a></li>
+<li><a href="#readers">Readers</a></li>
+<li><a href="#blog">Insights</a></li>
+<li><a href="#contact" class="nbtn">Work With Me</a></li>
+</ul>
+<div class="ham" id="hamBtn"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mmenu" id="mobMenu">
+<a href="#home" class="mlink">Home</a>
+<a href="#about" class="mlink">About</a>
+<a href="#services" class="mlink">Services</a>
+<a href="#authors" class="mlink">Authors</a>
+<a href="#readers" class="mlink">Readers</a>
+<a href="#blog" class="mlink">Insights</a>
+<a href="#contact" class="mlink">Work With Me</a>
+</div>
+
+<section class="hero" id="home">
+<div class="hdots"><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div></div>
+<div class="hwrap">
+<div class="htxt">
+<div class="hlab">Book Strategist Specialist</div>
+<h1 class="htitle">Your Book Has the Power to <em>Change Lives.</em> Let Us Make Sure the World Gets to Read It.</h1>
+<p class="hdesc">I help authors build movements, establish authority, reach the readers who need their message most, and create a lasting literary legacy. All projects managed exclusively via email for complete accountability.</p>
+<div class="hbtns">
+<a href="#contact" class="bw"><span>Submit Project Brief</span> <i class="fas fa-arrow-right"></i></a>
+<a href="#authors" class="bo">View Authors</a>
+</div>
+</div>
+<div class="himgw">
+<div class="hpic">
+<img src="GLORIA IMAGE.jpg" alt="Gloria Chaney Book Strategist Specialist">
+<div class="hbadge"><div class="bdot"></div><span>Strategic Excellence</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="trust sr">
+<div class="trustin">
+<div class="ti"><i class="fas fa-shield-halved"></i> Email Accountability</div>
+<div class="ti"><i class="fas fa-file-contract"></i> Fully Documented</div>
+<div class="ti"><i class="fas fa-globe"></i> International Clients</div>
+<div class="ti"><i class="fas fa-lock"></i> Confidential</div>
+<div class="ti"><i class="fas fa-award"></i> Premium Service</div>
+</div>
+</div>
+
+<section class="gy" id="about">
+<div class="wrap">
+<div class="abgrid">
+<div class="abpic srl">
+<img src="GLORIA IMAGE.jpg" alt="Gloria Chaney">
+<div class="abtag">Strategic Expertise</div>
+</div>
+<div class="abtxt srr">
+<div class="slab">About Gloria</div>
+<h2 class="stitle">The Strategist Who Sees What Your Book Can Become</h2>
+<div class="bar"></div>
+<p>I am Gloria Chaney, a Book Strategist Specialist dedicated to creating moments of absolute clarity for authors ready to take their work seriously.</p>
+<p>The difference between a book that transforms lives and one that disappears is almost always strategic. When I take on a project, I immerse myself completely in your book, your vision, your market, and your reader.</p>
+<p>Every project is managed through email, creating a complete record of every strategic decision. Your project deserves nothing less than complete accountability.</p>
+<div class="vgrid">
+<div class="vc"><h4>Accountability</h4><p>Every decision documented via email.</p></div>
+<div class="vc"><h4>Clarity</h4><p>Direct communication. No confusion.</p></div>
+<div class="vc"><h4>Excellence</h4><p>The highest standard for your book.</p></div>
+<div class="vc"><h4>Integrity</h4><p>Only projects I genuinely believe in.</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="dk" id="process">
+<div class="wrap" style="text-align:center;">
+<div class="slab sr" style="justify-content:center;">The Process</div>
+<h2 class="stitle sr" style="max-width:720px;margin:0 auto 16px;">Email-Based Strategic Process for Serious Authors</h2>
+<div class="barc sr"></div>
+<div class="pgrid">
+<div class="pcard sr d1"><div class="pnum">01</div><i class="fas fa-envelope-open-text"></i><h3>Submit Brief</h3><p>Complete a comprehensive project brief sharing your book, vision, and goals.</p></div>
+<div class="pcard sr d2"><div class="pnum">02</div><i class="fas fa-magnifying-glass-chart"></i><h3>Assessment</h3><p>Within 48 hours receive strategic insights and next steps.</p></div>
+<div class="pcard sr d3"><div class="pnum">03</div><i class="fas fa-file-signature"></i><h3>Proposal</h3><p>Receive a detailed proposal with strategy and timeline.</p></div>
+<div class="pcard sr d4"><div class="pnum">04</div><i class="fas fa-rocket"></i><h3>Execution</h3><p>Full strategic execution via email. Every decision documented.</p></div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+<div class="slab sr">Services</div>
+<h2 class="stitle sr">Strategic Services for Serious Authors</h2>
+<p class="sdesc sr">Every engagement is bespoke. No templates. No standard packages. Only your book and what it deserves.</p>
+
+<div class="svcc sr">
+<div class="svch" onclick="togSvc(this)"><div class="svchl"><span class="svcn">01</span><div><h3>Book Concept Strategy</h3><span>Transform an idea into a strategic foundation</span></div></div><i class="fas fa-chevron-down svca"></i></div>
+<div class="svcb"><div class="svci"><p>The concept stage determines everything. Authors who invest here build on solid ground.</p>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Concept Clarity Analysis</h4><p>Core message, unique value, and strategic potential.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Genre Positioning</h4><p>Marketplace assessment for discoverability.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Target Reader Profiling</h4><p>Psychographics, habits, and emotional needs.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Competitive Analysis</h4><p>Gaps, opportunities, and positioning advantages.</p></div></div>
+<div class="svco"><h4>Outcome</h4><p>An unshakeable strategic foundation for every decision going forward.</p></div>
+</div></div></div>
+
+<div class="svcc sr">
+<div class="svch" onclick="togSvc(this)"><div class="svchl"><span class="svcn">02</span><div><h3>Manuscript Structural Strategy</h3><span>Create a reader experience that cannot be abandoned</span></div></div><i class="fas fa-chevron-down svca"></i></div>
+<div class="svcb"><div class="svci"><p>Structure is about how your reader experiences every page and chapter.</p>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Manuscript Assessment</h4><p>Architecture, pacing, and reader experience.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Chapter Flow Strategy</h4><p>Progression for engagement and impact.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Reader Experience Mapping</h4><p>Engagement peaks and disengagement points.</p></div></div>
+<div class="svco"><h4>Outcome</h4><p>A structurally sound manuscript designed for word-of-mouth momentum.</p></div>
+</div></div></div>
+
+<div class="svcc sr">
+<div class="svch" onclick="togSvc(this)"><div class="svchl"><span class="svcn">03</span><div><h3>Market Positioning Strategy</h3><span>Claim the position your book deserves</span></div></div><i class="fas fa-chevron-down svca"></i></div>
+<div class="svcb"><div class="svci"><p>Positioning is the most powerful lever for any author entering the marketplace.</p>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Competitive Market Analysis</h4><p>Landscape and strategic opportunities.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Positioning Statement</h4><p>What your book is, who it serves, why it is unique.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Brand Alignment</h4><p>Consistent messaging across all touchpoints.</p></div></div>
+<div class="svco"><h4>Outcome</h4><p>A differentiated position that makes your ideal reader reach for your book.</p></div>
+</div></div></div>
+
+<div class="svcc sr">
+<div class="svch" onclick="togSvc(this)"><div class="svchl"><span class="svcn">04</span><div><h3>Book Launch Strategy</h3><span>Momentum before and long after launch</span></div></div><i class="fas fa-chevron-down svca"></i></div>
+<div class="svcb"><div class="svci"><p>Most launches fail because they are treated as a single event instead of a campaign.</p>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Pre-Launch 90 Days</h4><p>Audience building and anticipation creation.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Launch Timeline</h4><p>Week-by-week milestones and actions.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Post-Launch Momentum</h4><p>Sustained visibility and community building.</p></div></div>
+<div class="svco"><h4>Outcome</h4><p>Launch with confidence knowing exactly what to do and when.</p></div>
+</div></div></div>
+
+<div class="svcc sr">
+<div class="svch" onclick="togSvc(this)"><div class="svchl"><span class="svcn">05</span><div><h3>Complete Strategy Partnership</h3><span>End-to-end from first idea to lasting legacy</span></div></div><i class="fas fa-chevron-down svca"></i></div>
+<div class="svcb"><div class="svci"><p>The most comprehensive engagement for fully committed authors.</p>
+<div class="deli"><i class="fas fa-check"></i><div><h4>All Services Integrated</h4><p>Seamlessly coordinated strategic framework.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Priority Response 24 Hours</h4><p>Priority attention throughout partnership.</p></div></div>
+<div class="deli"><i class="fas fa-check"></i><div><h4>Legacy Strategy</h4><p>Foundation of a lasting author career.</p></div></div>
+<div class="svco"><h4>Outcome</h4><p>A book positioned precisely, launched powerfully, built for lasting impact.</p></div>
+</div></div></div>
+</div>
+</section>
+
+<section class="dk" id="authors">
+<div class="wrap">
+<div style="text-align:center;">
+<div class="slab sr" style="justify-content:center;">Collaborations</div>
+<h2 class="stitle sr">Authors I Have Strategically Supported</h2>
+<div class="barc sr"></div>
+</div>
+<div class="agrid">
+
+<div class="acard sr">
+<div class="avis">
+<a href="https://a.co/d/0gbMhlJu" target="_blank" rel="noopener"><div class="apic"><img src="Elizabeth Image.jpg" alt="Elizabeth Strout"></div></a>
+<a href="https://a.co/d/0gbMhlJu" target="_blank" rel="noopener"><div class="abk"><img src="Elizabeth Book.jpg" alt="Elizabeth Strout Book"></div></a>
+<a href="https://a.co/d/0gbMhlJu" target="_blank" rel="noopener" class="amz"><svg viewBox="0 0 24 24" width="12" height="12" fill="#ff9900"><path d="M13.958 10.09c0 1.232.029 2.256-.591 3.351-.502.891-1.301 1.438-2.186 1.438-1.214 0-1.922-.924-1.922-2.292 0-2.692 2.415-3.182 4.7-3.182v.685zm3.186 7.705c-.209.189-.512.201-.748.074-1.051-.872-1.238-1.276-1.814-2.106-1.736 1.77-2.964 2.3-5.209 2.3-2.66 0-4.731-1.641-4.731-4.923 0-2.565 1.391-4.309 3.37-5.164 1.715-.754 4.11-.891 5.942-1.095v-.41c0-.753.058-1.642-.383-2.294-.385-.579-1.124-.82-1.775-.82-1.205 0-2.277.618-2.54 1.897-.054.285-.261.567-.549.581l-3.074-.331c-.259-.058-.548-.266-.474-.66C5.771 1.145 8.854 0 11.634 0c1.413 0 3.262.376 4.376 1.448 1.413 1.318 1.279 3.076 1.279 4.99v4.515c0 1.358.564 1.953 1.095 2.686.189.26.229.573-.009.767-.594.496-1.651 1.419-2.231 1.935v-.046z"></path><path d="M21.832 18.96C19.27 20.89 15.473 22 12.193 22c-4.618 0-8.78-1.708-11.929-4.549-.247-.223-.025-.527.271-.354 3.395 1.975 7.599 3.163 11.937 3.163 2.929 0 6.148-.607 9.111-1.864.447-.189.822.295.399.614l.05-.05z"></path><path d="M22.8 17.6c-.338-.433-2.232-.207-3.084-.104-.259.031-.299-.194-.065-.357 1.509-1.061 3.986-.754 4.276-.399.29.357-.078 2.826-1.493 4.007-.217.181-.424.085-.328-.155.318-.791 1.031-2.559.694-2.992z"></path></svg><span>Amazon</span></a>
+</div>
+<div>
+<h3 class="aname">Elizabeth Strout</h3>
+<span class="agen">Literary Fiction</span>
+<span class="arole">Pulitzer Prize Winning Author</span>
+<a href="mailto:elizabeth@elizabethstroutauthor.com" class="aem"><i class="fas fa-envelope"></i> elizabeth@elizabethstroutauthor.com</a>
+<div class="abl"><h4>Challenge</h4><p>Positioning literary fiction in an increasingly commercial marketplace while maintaining artistic integrity.</p></div>
+<div class="abl"><h4>Approach</h4><p>Comprehensive market positioning celebrating quiet storytelling power while reaching sophisticated readers.</p></div>
+<div class="aq"><p>Gloria sees what a book can become before anyone else does. Her documented process meant every insight was preserved and actionable.</p></div>
+</div>
+</div>
+
+<div class="acard sr">
+<div class="avis">
+<a href="https://a.co/d/00oiHrIP" target="_blank" rel="noopener"><div class="apic"><img src="Ann image.jpg" alt="Ann Patchett"></div></a>
+<a href="https://a.co/d/00oiHrIP" target="_blank" rel="noopener"><div class="abk"><img src="Ann book.jpg" alt="Ann Patchett Book"></div></a>
+<a href="https://a.co/d/00oiHrIP" target="_blank" rel="noopener" class="amz"><svg viewBox="0 0 24 24" width="12" height="12" fill="#ff9900"><path d="M13.958 10.09c0 1.232.029 2.256-.591 3.351-.502.891-1.301 1.438-2.186 1.438-1.214 0-1.922-.924-1.922-2.292 0-2.692 2.415-3.182 4.7-3.182v.685zm3.186 7.705c-.209.189-.512.201-.748.074-1.051-.872-1.238-1.276-1.814-2.106-1.736 1.77-2.964 2.3-5.209 2.3-2.66 0-4.731-1.641-4.731-4.923 0-2.565 1.391-4.309 3.37-5.164 1.715-.754 4.11-.891 5.942-1.095v-.41c0-.753.058-1.642-.383-2.294-.385-.579-1.124-.82-1.775-.82-1.205 0-2.277.618-2.54 1.897-.054.285-.261.567-.549.581l-3.074-.331c-.259-.058-.548-.266-.474-.66C5.771 1.145 8.854 0 11.634 0c1.413 0 3.262.376 4.376 1.448 1.413 1.318 1.279 3.076 1.279 4.99v4.515c0 1.358.564 1.953 1.095 2.686.189.26.229.573-.009.767-.594.496-1.651 1.419-2.231 1.935v-.046z"></path><path d="M21.832 18.96C19.27 20.89 15.473 22 12.193 22c-4.618 0-8.78-1.708-11.929-4.549-.247-.223-.025-.527.271-.354 3.395 1.975 7.599 3.163 11.937 3.163 2.929 0 6.148-.607 9.111-1.864.447-.189.822.295.399.614l.05-.05z"></path><path d="M22.8 17.6c-.338-.433-2.232-.207-3.084-.104-.259.031-.299-.194-.065-.357 1.509-1.061 3.986-.754 4.276-.399.29.357-.078 2.826-1.493 4.007-.217.181-.424.085-.328-.155.318-.791 1.031-2.559.694-2.992z"></path></svg><span>Amazon</span></a>
+</div>
+<div>
+<h3 class="aname">Ann Patchett</h3>
+<span class="agen">Literary Fiction and Nonfiction</span>
+<span class="arole">Bestselling Author</span>
+<a href="mailto:auhtorannpatchett.books@gmail.com" class="aem"><i class="fas fa-envelope"></i> auhtorannpatchett.books@gmail.com</a>
+<div class="abl"><h4>Challenge</h4><p>Expanding reach across fiction and nonfiction while maintaining a cohesive author brand.</p></div>
+<div class="abl"><h4>Approach</h4><p>Unified brand positioning with cross-genre audience mapping.</p></div>
+<div class="aq"><p>Working with Gloria was like having someone finally see the full picture of what I was trying to build.</p></div>
+</div>
+</div>
+
+<div class="acard sr">
+<div class="avis">
+<a href="https://a.co/d/0fc4FZaA" target="_blank" rel="noopener"><div class="apic"><img src="Partrick Image.webp" alt="Patrick Ryan"></div></a>
+<a href="https://a.co/d/0fc4FZaA" target="_blank" rel="noopener"><div class="abk"><img src="Partrick Book.jpg" alt="Patrick Ryan Book"></div></a>
+<a href="https://a.co/d/0fc4FZaA" target="_blank" rel="noopener" class="amz"><svg viewBox="0 0 24 24" width="12" height="12" fill="#ff9900"><path d="M13.958 10.09c0 1.232.029 2.256-.591 3.351-.502.891-1.301 1.438-2.186 1.438-1.214 0-1.922-.924-1.922-2.292 0-2.692 2.415-3.182 4.7-3.182v.685zm3.186 7.705c-.209.189-.512.201-.748.074-1.051-.872-1.238-1.276-1.814-2.106-1.736 1.77-2.964 2.3-5.209 2.3-2.66 0-4.731-1.641-4.731-4.923 0-2.565 1.391-4.309 3.37-5.164 1.715-.754 4.11-.891 5.942-1.095v-.41c0-.753.058-1.642-.383-2.294-.385-.579-1.124-.82-1.775-.82-1.205 0-2.277.618-2.54 1.897-.054.285-.261.567-.549.581l-3.074-.331c-.259-.058-.548-.266-.474-.66C5.771 1.145 8.854 0 11.634 0c1.413 0 3.262.376 4.376 1.448 1.413 1.318 1.279 3.076 1.279 4.99v4.515c0 1.358.564 1.953 1.095 2.686.189.26.229.573-.009.767-.594.496-1.651 1.419-2.231 1.935v-.046z"></path><path d="M21.832 18.96C19.27 20.89 15.473 22 12.193 22c-4.618 0-8.78-1.708-11.929-4.549-.247-.223-.025-.527.271-.354 3.395 1.975 7.599 3.163 11.937 3.163 2.929 0 6.148-.607 9.111-1.864.447-.189.822.295.399.614l.05-.05z"></path><path d="M22.8 17.6c-.338-.433-2.232-.207-3.084-.104-.259.031-.299-.194-.065-.357 1.509-1.061 3.986-.754 4.276-.399.29.357-.078 2.826-1.493 4.007-.217.181-.424.085-.328-.155.318-.791 1.031-2.559.694-2.992z"></path></svg><span>Amazon</span></a>
+</div>
+<div>
+<h3 class="aname">Patrick Ryan</h3>
+<span class="agen">Contemporary Fiction</span>
+<span class="arole">Award Winning Author</span>
+<div class="abl"><h4>Challenge</h4><p>Positioning a distinctive voice for broader visibility while preserving literary depth.</p></div>
+<div class="abl"><h4>Approach</h4><p>Targeted positioning highlighting unique prose qualities and underserved reader segments.</p></div>
+<div class="aq"><p>Gloria understands books at a level most people in this industry simply do not.</p></div>
+</div>
+</div>
+
+<div class="acard sr">
+<div class="avis">
+<a href="https://a.co/d/0ea8L2cI" target="_blank" rel="noopener"><div class="apic"><img src="chaley image.jpg" alt="Carley Fortune"></div></a>
+<a href="https://a.co/d/0ea8L2cI" target="_blank" rel="noopener"><div class="abk"><img src="chaley book.jpg" alt="Carley Fortune Book"></div></a>
+<a href="https://a.co/d/0ea8L2cI" target="_blank" rel="noopener" class="amz"><svg viewBox="0 0 24 24" width="12" height="12" fill="#ff9900"><path d="M13.958 10.09c0 1.232.029 2.256-.591 3.351-.502.891-1.301 1.438-2.186 1.438-1.214 0-1.922-.924-1.922-2.292 0-2.692 2.415-3.182 4.7-3.182v.685zm3.186 7.705c-.209.189-.512.201-.748.074-1.051-.872-1.238-1.276-1.814-2.106-1.736 1.77-2.964 2.3-5.209 2.3-2.66 0-4.731-1.641-4.731-4.923 0-2.565 1.391-4.309 3.37-5.164 1.715-.754 4.11-.891 5.942-1.095v-.41c0-.753.058-1.642-.383-2.294-.385-.579-1.124-.82-1.775-.82-1.205 0-2.277.618-2.54 1.897-.054.285-.261.567-.549.581l-3.074-.331c-.259-.058-.548-.266-.474-.66C5.771 1.145 8.854 0 11.634 0c1.413 0 3.262.376 4.376 1.448 1.413 1.318 1.279 3.076 1.279 4.99v4.515c0 1.358.564 1.953 1.095 2.686.189.26.229.573-.009.767-.594.496-1.651 1.419-2.231 1.935v-.046z"></path><path d="M21.832 18.96C19.27 20.89 15.473 22 12.193 22c-4.618 0-8.78-1.708-11.929-4.549-.247-.223-.025-.527.271-.354 3.395 1.975 7.599 3.163 11.937 3.163 2.929 0 6.148-.607 9.111-1.864.447-.189.822.295.399.614l.05-.05z"></path><path d="M22.8 17.6c-.338-.433-2.232-.207-3.084-.104-.259.031-.299-.194-.065-.357 1.509-1.061 3.986-.754 4.276-.399.29.357-.078 2.826-1.493 4.007-.217.181-.424.085-.328-.155.318-.791 1.031-2.559.694-2.992z"></path></svg><span>Amazon</span></a>
+</div>
+<div>
+<h3 class="aname">Carley Fortune</h3>
+<span class="agen">Romance and Contemporary Fiction</span>
+<span class="arole">Bestselling Author</span>
+<a href="mailto:intocarleyfortune@gmail.com" class="aem"><i class="fas fa-envelope"></i> intocarleyfortune@gmail.com</a>
+<div class="abl"><h4>Challenge</h4><p>Sustaining bestseller momentum and building a devoted reader community across releases.</p></div>
+<div class="abl"><h4>Approach</h4><p>Reader retention strategy and multi-book positioning framework.</p></div>
+<div class="aq"><p>Gloria does not just build strategies. She builds ecosystems. Every email contained insights I could immediately act on.</p></div>
+</div>
+</div>
+
+<div class="acard sr">
+<div class="avis">
+<a href="https://a.co/d/0gBCdm8B" target="_blank" rel="noopener"><div class="apic"><img src="Tarloy image.jpg" alt="Taylor Jenkins Reid"></div></a>
+<a href="https://a.co/d/0gBCdm8B" target="_blank" rel="noopener"><div class="abk"><img src="Tarloy Book.jpg" alt="Taylor Jenkins Reid Book"></div></a>
+<a href="https://a.co/d/0gBCdm8B" target="_blank" rel="noopener" class="amz"><svg viewBox="0 0 24 24" width="12" height="12" fill="#ff9900"><path d="M13.958 10.09c0 1.232.029 2.256-.591 3.351-.502.891-1.301 1.438-2.186 1.438-1.214 0-1.922-.924-1.922-2.292 0-2.692 2.415-3.182 4.7-3.182v.685zm3.186 7.705c-.209.189-.512.201-.748.074-1.051-.872-1.238-1.276-1.814-2.106-1.736 1.77-2.964 2.3-5.209 2.3-2.66 0-4.731-1.641-4.731-4.923 0-2.565 1.391-4.309 3.37-5.164 1.715-.754 4.11-.891 5.942-1.095v-.41c0-.753.058-1.642-.383-2.294-.385-.579-1.124-.82-1.775-.82-1.205 0-2.277.618-2.54 1.897-.054.285-.261.567-.549.581l-3.074-.331c-.259-.058-.548-.266-.474-.66C5.771 1.145 8.854 0 11.634 0c1.413 0 3.262.376 4.376 1.448 1.413 1.318 1.279 3.076 1.279 4.99v4.515c0 1.358.564 1.953 1.095 2.686.189.26.229.573-.009.767-.594.496-1.651 1.419-2.231 1.935v-.046z"></path><path d="M21.832 18.96C19.27 20.89 15.473 22 12.193 22c-4.618 0-8.78-1.708-11.929-4.549-.247-.223-.025-.527.271-.354 3.395 1.975 7.599 3.163 11.937 3.163 2.929 0 6.148-.607 9.111-1.864.447-.189.822.295.399.614l.05-.05z"></path><path d="M22.8 17.6c-.338-.433-2.232-.207-3.084-.104-.259.031-.299-.194-.065-.357 1.509-1.061 3.986-.754 4.276-.399.29.357-.078 2.826-1.493 4.007-.217.181-.424.085-.328-.155.318-.791 1.031-2.559.694-2.992z"></path></svg><span>Amazon</span></a>
+</div>
+<div>
+<h3 class="aname">Taylor Jenkins Reid</h3>
+<span class="agen">Historical Fiction and Romance</span>
+<span class="arole">International Bestselling Author</span>
+<a href="mailto:taylorjenkinsreid10@gmail.com" class="aem"><i class="fas fa-envelope"></i> taylorjenkinsreid10@gmail.com</a>
+<div class="abl"><h4>Challenge</h4><p>Positioning historical fiction and romance for both critical acclaim and mass appeal.</p></div>
+<div class="abl"><h4>Approach</h4><p>Dual-positioning strategy honoring literary depth while maximizing emotional pull.</p></div>
+<div class="aq"><p>Gloria Chaney is the strategist every serious author needs. Her email-based process is brilliant. Nothing gets lost.</p></div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="results">
+<div class="wrap" style="text-align:center;">
+<div class="slab sr" style="justify-content:center;">Impact</div>
+<h2 class="stitle sr">Strategy Produces Results</h2>
+<div class="barc sr"></div>
+<div class="rgrid">
+<div class="rc sr d1"><i class="fas fa-eye"></i><h4>Market Visibility</h4><p>Books positioned for immediate recognition.</p></div>
+<div class="rc sr d2"><i class="fas fa-crown"></i><h4>Author Authority</h4><p>From invisibility to recognized authority.</p></div>
+<div class="rc sr d3"><i class="fas fa-rocket"></i><h4>Launch Momentum</h4><p>Pre-launch anticipation and sustained growth.</p></div>
+<div class="rc sr d4"><i class="fas fa-users"></i><h4>Reader Communities</h4><p>Communities championing books long after release.</p></div>
+<div class="rc sr d5"><i class="fas fa-lightbulb"></i><h4>Strategic Clarity</h4><p>Understanding exactly who your reader is.</p></div>
+<div class="rc sr d1"><i class="fas fa-infinity"></i><h4>Lasting Legacy</h4><p>Foundation of a lasting literary career.</p></div>
+</div>
+</div>
+</section>
+
+<section class="dk" id="readers">
+<div class="wrap" style="text-align:center;">
+<div class="slab sr" style="justify-content:center;">For Readers</div>
+<h2 class="stitle sr">A Space for Readers Who Take Great Books Seriously</h2>
+<div class="barc sr"></div>
+<div class="rdgrid">
+<div class="rdc sr d1"><i class="fas fa-star"></i><h3>Featured Authors</h3><p>Monthly spotlights on authors whose work deserves attention.</p></div>
+<div class="rdc sr d2"><i class="fas fa-list-check"></i><h3>Curated Lists</h3><p>Thoughtfully curated selections, not algorithms.</p></div>
+<div class="rdc sr d3"><i class="fas fa-microphone-lines"></i><h3>Interviews</h3><p>Deep conversations behind the books you love.</p></div>
+<div class="rdc sr d4"><i class="fas fa-book-open-reader"></i><h3>Reading Guides</h3><p>Discussion prompts to deepen your experience.</p></div>
+<div class="rdc sr d5"><i class="fas fa-people-group"></i><h3>Email Book Club</h3><p>Monthly reads with meaningful discussion.</p></div>
+<div class="rdc sr d1"><i class="fas fa-envelope-open"></i><h3>Newsletter</h3><p>The Strategic Shelf delivers curated experiences monthly.</p></div>
+</div>
+<div class="nlb sr">
+<h3>Join The Strategic Shelf</h3>
+<p>A monthly newsletter for readers serious about great books.</p>
+<div class="nlt">
+<div class="nli"><i class="fas fa-check"></i> Author Spotlights</div>
+<div class="nli"><i class="fas fa-check"></i> Curated Lists</div>
+<div class="nli"><i class="fas fa-check"></i> Interviews</div>
+<div class="nli"><i class="fas fa-check"></i> Book Club</div>
+</div>
+<a href="mailto:chaneygloria91@gmail.com?subject=Subscribe%20Strategic%20Shelf" class="bw" style="display:inline-flex;background:#fff;color:#000;"><span>Subscribe</span> <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+</section>
+
+<section class="gy" id="blog">
+<div class="wrap" style="text-align:center;">
+<div class="slab sr" style="justify-content:center;">Insights</div>
+<h2 class="stitle sr">Strategic Insights for Authors and Readers</h2>
+<div class="barc sr"></div>
+<div class="bgrid" style="text-align:left;">
+<div class="bc sr d1"><div class="bctop"><span class="bcat">Authors</span><h3>Why Talent Is Never Enough</h3></div><p>Why brilliant books fail and what successful authors understand differently.</p><a href="#contact" class="blink">Read More</a></div>
+<div class="bc sr d2"><div class="bctop"><span class="bcat">Authors</span><h3>The Mistake Before Chapter One</h3></div><p>Why strategic positioning before writing is critical to success.</p><a href="#contact" class="blink">Read More</a></div>
+<div class="bc sr d3"><div class="bctop"><span class="bcat">Readers</span><h3>What Makes a Great Book Great</h3></div><p>Insights from inside the book strategy world.</p><a href="#contact" class="blink">Read More</a></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="ctgrid">
+<div class="ctl srl">
+<div class="slab">Work With Me</div>
+<h2 class="stitle">Begin Your Strategic Book Journey</h2>
+<div class="bar"></div>
+<p>Complete the brief and I will respond via email within 48 hours. All projects managed exclusively via email.</p>
+<div class="cti"><div class="ctic"><i class="fas fa-user"></i></div><div class="ctt"><span class="lb">Strategist</span><span class="vl">Gloria Chaney</span></div></div>
+<div class="cti"><div class="ctic"><i class="fas fa-envelope"></i></div><div class="ctt"><span class="lb">Email</span><a href="mailto:chaneygloria91@gmail.com">chaneygloria91@gmail.com</a></div></div>
+<div class="cti"><div class="ctic"><i class="fas fa-briefcase"></i></div><div class="ctt"><span class="lb">Profession</span><span class="vl">Book Strategist Specialist</span></div></div>
+<div class="cti"><div class="ctic"><i class="fas fa-globe"></i></div><div class="ctt"><span class="lb">Availability</span><span class="vl">International, Email-Based</span></div></div>
+<div class="rtb">
+<h4>Response Times</h4>
+<div class="rtr"><span>Project Briefs</span><span>48 Hours</span></div>
+<div class="rtr"><span>General Inquiries</span><span>72 Hours</span></div>
+</div>
+</div>
+<div class="fbox srr">
+<h3>Strategic Project Brief</h3>
+<span class="fsub">Your book journey begins here.</span>
+<form action="https://formspree.io/f/mlgyrjjq" method="POST">
+<div class="frow"><div class="fg"><label>Full Name</label><input type="text" name="fullName" required placeholder="Your name"></div><div class="fg"><label>Email</label><input type="email" name="email" required placeholder="Your email"></div></div>
+<div class="frow"><div class="fg"><label>Book Title</label><input type="text" name="bookTitle" required placeholder="Title or working title"></div><div class="fg"><label>Genre</label><input type="text" name="genre" required placeholder="e.g. Literary Fiction"></div></div>
+<div class="fg"><label>Current Stage</label><select name="stage" required><option value="" disabled selected>Select stage</option><option value="idea">Idea stage</option><option value="outlining">Outlining or drafting</option><option value="progress">Manuscript in progress</option><option value="complete">Completed manuscript</option><option value="launch">Preparing to launch</option><option value="post">Post-launch support</option></select></div>
+<div class="fg"><label>About Your Book</label><textarea name="about" required placeholder="Tell me about your book and vision."></textarea></div>
+<div class="fg"><label>Target Reader</label><textarea name="reader" required placeholder="Who they are and why your book speaks to them."></textarea></div>
+<div class="fg"><label>Biggest Challenge</label><textarea name="challenge" required placeholder="What is holding your book back?"></textarea></div>
+<div class="frow"><div class="fg"><label>Timeline</label><input type="text" name="timeline" placeholder="e.g. 3 months"></div><div class="fg"><label>How Did You Find Me</label><input type="text" name="source" placeholder="Referral, search, etc."></div></div>
+<button type="submit" class="subbtn">Submit Project Brief <i class="fas fa-arrow-right" style="margin-left:6px;"></i></button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<div class="fin">
+<div class="finin sr">
+<h2>Your Book Has Been Waiting. Let Us Build the <em>Strategy It Deserves.</em></h2>
+<p>A powerful book and a powerful strategy together create something unstoppable. If you are ready, I am ready.</p>
+<div class="finb">
+<a href="#contact" class="bw"><span>Submit Project Brief</span> <i class="fas fa-arrow-right"></i></a>
+<a href="mailto:chaneygloria91@gmail.com" class="bo"><i class="fas fa-envelope"></i> chaneygloria91@gmail.com</a>
+</div>
+</div>
+</div>
+
+<footer class="footer">
+<div class="ftgrid">
+<div class="ftbrand">
+<div class="ftlogo">Gloria Chaney</div>
+<span class="ftsub">Book Strategist Specialist</span>
+<p>Every great book deserves an equally great strategy.</p>
+<a href="mailto:chaneygloria91@gmail.com" class="ftem"><i class="fas fa-envelope"></i> chaneygloria91@gmail.com</a>
+</div>
+<div class="ftcol"><h4>Navigate</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#authors">Authors</a></li><li><a href="#contact">Work With Me</a></li></ul></div>
+<div class="ftcol"><h4>Readers</h4><ul><li><a href="#readers">Community</a></li><li><a href="#readers">Featured Authors</a></li><li><a href="#readers">Reading Lists</a></li><li><a href="#readers">Newsletter</a></li></ul></div>
+<div class="ftcol"><h4>Resources</h4><ul><li><a href="#blog">Insights</a></li><li><a href="#process">Process</a></li><li><a href="#results">Results</a></li><li><a href="#contact">Contact</a></li></ul></div>
+</div>
+<div class="ftbot">
+<p>2024 Gloria Chaney. All Rights Reserved.</p>
+<span class="fq">Every great book deserves an equally great strategy.</span>
+</div>
+</footer>
+
+<a href="#home" class="btt" id="bttBtn"><i class="fas fa-chevron-up"></i></a>
+
+<script>
+window.addEventListener("load", function() {
+setTimeout(function() {
+document.getElementById("preloader").classList.add("done");
+}, 2500);
+});
+
+var nav = document.getElementById("mainNav");
+window.addEventListener("scroll", function() {
+if (window.scrollY > 65) { nav.classList.add("scrolled"); }
+else { nav.classList.remove("scrolled"); }
+});
+
+var ham = document.getElementById("hamBtn");
+var mob = document.getElementById("mobMenu");
+ham.addEventListener("click", function() {
+ham.classList.toggle("open");
+mob.classList.toggle("open");
+});
+var mlinks = document.querySelectorAll(".mlink");
+for (var i = 0; i < mlinks.length; i++) {
+mlinks[i].addEventListener("click", function() {
+ham.classList.remove("open");
+mob.classList.remove("open");
+});
+}
+
+function reveal() {
+var els = document.querySelectorAll(".sr, .srl, .srr");
+var wh = window.innerHeight;
+for (var i = 0; i < els.length; i++) {
+if (els[i].getBoundingClientRect().top <= wh * 0.9) {
+els[i].classList.add("on");
+}
+}
+}
+window.addEventListener("scroll", reveal);
+window.addEventListener("load", reveal);
+
+function togSvc(el) {
+var body = el.nextElementSibling;
+var arrow = el.querySelector(".svca");
+var allB = document.querySelectorAll(".svcb");
+var allA = document.querySelectorAll(".svca");
+if (body.classList.contains("open")) {
+body.classList.remove("open");
+arrow.classList.remove("open");
+} else {
+for (var i = 0; i < allB.length; i++) { allB[i].classList.remove("open"); }
+for (var j = 0; j < allA.length; j++) { allA[j].classList.remove("open"); }
+body.classList.add("open");
+arrow.classList.add("open");
+}
+}
+
+var btt = document.getElementById("bttBtn");
+window.addEventListener("scroll", function() {
+if (window.scrollY > 400) { btt.classList.add("show"); }
+else { btt.classList.remove("show"); }
+});
+
+var anchors = document.querySelectorAll("a[href^='#']");
+for (var i = 0; i < anchors.length; i++) {
+anchors[i].addEventListener("click", function(e) {
+e.preventDefault();
+var target = document.querySelector(this.getAttribute("href"));
+if (target) {
+window.scrollTo({top: target.offsetTop - 72, behavior: "smooth"});
+}
+});
+}
+</script>
+
+</body>
+</html>
